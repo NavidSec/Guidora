@@ -1,85 +1,25 @@
-# Guidora – Mobile Consultation Platform
+# Guidora
 
-Guidora is a mobile-based consultation platform designed to connect users with qualified experts for scheduled advisory sessions. Specialists such as legal, academic, or career consultants can provide paid consulting services based on predefined time durations and pricing models.
+Guidora is a consultation-booking platform: specialists (legal, academic, career, and similar) register, set their session lengths and prices, and clients book appointments with them through an Android app.
 
-------------------------------------------------------------
+It started as an academic project and is still in active development. The interesting part for me was wiring a real mobile client to a backend I control end to end.
 
-## Project Architecture
+## Structure
 
-Guidora: 
-client       # Android - Kotlin 
-server       # Backend - Python 
+- `client/` — Android app in Kotlin, Retrofit for API calls
+- `server/` — Python backend with FastAPI and JWT authentication
 
-------------------------------------------------------------
+The client and server talk over REST with JSON payloads.
 
-## Features
+## What works so far
 
 - User authentication and onboarding
-- Expert registration a
-- Appointment scheduling system
+- Expert registration
+- Appointment scheduling
 - Pricing configuration for consulting services
-- JSON-based communication between client and server
-- Modular architecture for future expansion
 
-Planned Enhancements:
-- In-app payment integration
-- Voice-based consultation support
-- Rating and feedback system for experts
-
-------------------------------------------------------------
-
-## Technologies Used
-
-Client:
-- Kotlin
-- Android Studio
-- Retrofit (API communication)
-- MVVM design pattern (planned)
-
-Server:
-- Python
-- FastAPI
-- JWT authentication
-------------------------------------------------------------
-
-## Client-Server Communication
-
-The mobile client communicates with the backend via secure RESTful APIs using JSON data exchange protocols.
-
-------------------------------------------------------------
-
-## Contributors
-
-Repository managed collaboratively through GitHub workflow including branches and pull requests.
-
-------------------------------------------------------------
+Still planned: in-app payments, voice consultations, and a rating system.
 
 ## License
 
-MIT License
-
-Copyright (c) 2025
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the “Software”), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-------------------------------------------------------------
-
-## Project Status
-
-Active development
-Educational and non-commercial academic project
-Mobile–backend architecture demonstration
-Team collaboration through Git and version control
+MIT. See [LICENSE](LICENSE).
